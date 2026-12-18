@@ -2,7 +2,7 @@
 
 - [Modrinth](https://modrinth.com/mod/armor-hud-by-mcjunky33)
 - [Curseforge](https://www.curseforge.com/minecraft/mc-mods/armor-hud-by-mcjunky33)
-- [Github Old Repo](https://github.com/Mcjunky332/ArmorHudMod)
+- [Github Old Repo](https://github.com/Mcjunky33/ArmorHudMod)
 
 ## Supported Minecraft Versions
 
