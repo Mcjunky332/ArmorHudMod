@@ -46,7 +46,7 @@ dependencies {
 
     // Fabric API. This is technically optional, but you probably want it anyway.
     implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
-    implementation "maven.modrinth:modmenu:21.0.0"
+    implementation "maven.modrinth:modmenu:22.0.0-rc.1"
     implementation("io.github.llamalad7:mixinextras-fabric:0.5.5")
     include("io.github.llamalad7:mixinextras-fabric:0.5.5")
 

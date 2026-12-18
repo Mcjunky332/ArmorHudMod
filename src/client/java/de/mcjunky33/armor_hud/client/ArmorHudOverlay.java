@@ -3,7 +3,7 @@ package de.mcjunky33.armor_hud.client;
 import de.mcjunky33.armor_hud.client.config.ArmorHudConfig;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
@@ -15,7 +15,7 @@ import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElement;
 public class ArmorHudOverlay implements HudElement {
 
     @Override
-    public void extractRenderState(net.minecraft.client.gui.GuiGraphicsExtractor graphics, net.minecraft.client.DeltaTracker deltaTracker) {
+    public void extractRenderState(net.minecraft.client.gui.GuiGraphicsExtractor graphics) {
         renderArmorUI(graphics, -1, -1);
     }
 
@@ -378,10 +378,10 @@ public class ArmorHudOverlay implements HudElement {
             context.pose().translate((float)drawX + 11.0f, (float)drawY + 11.0f);
             context.pose().rotate((float) Math.toRadians(90));
             context.pose().translate(-11.0f, -11.0f);
-            context.blit(RenderPipelines.GUI_TEXTURED, texture, 0, 0, 0, 0, texW, texH, texW, texH);
+            context.blit(GuiPipeline.TEXTURED, texture, 0, 0, 0, 0, texW, texH, texW, texH);
             context.pose().popMatrix();
         } else {
-            context.blit(RenderPipelines.GUI_TEXTURED, texture, drawX, drawY, 0, 0, texW, texH, texW, texH);
+            context.blit(GuiPipeline.TEXTURED, texture, drawX, drawY, 0, 0, texW, texH, texW, texH);
         }
 
         for (int i = 0; i < active.size(); i++) {
@@ -412,7 +412,7 @@ public class ArmorHudOverlay implements HudElement {
         if (config.isShowBoxTexture()) {
             if (!config.isUseHotbarTexture()) {
                 Identifier texture = config.isDarkMode() ? HOTBAR_TEXTURE_DARK : HOTBAR_TEXTURE;
-                context.blit(RenderPipelines.GUI_TEXTURED, texture, boxX, boxY, 0, 0, boxSize, boxSize, boxSize, boxSize);
+                context.blit(GuiPipeline.TEXTURED, texture, boxX, boxY, 0, 0, boxSize, boxSize, boxSize, boxSize);
             }
         }
 
