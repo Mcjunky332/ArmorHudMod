@@ -18,7 +18,6 @@
 - 26.1.1
 - 26.2
 - 26.3
-- 26.4
 
 *Versions 1.21.2 to 1.21.5 were never supported*
 
