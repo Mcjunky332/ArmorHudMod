@@ -26,7 +26,6 @@
 
 - [Fabric API](https://modrinth.com/mod/fabric-api)
 - [ModMenu](https://modrinth.com/mod/modmenu)
-- [TranslucencyFix (required for 1.21-1.21.1)](https://modrinth.com/mod/translucencyfix/)
 
 ---
 
@@ -54,7 +53,7 @@ Armor Hud gives you a competitive advantage by letting you monitor your armor’
 
 ### How to Use
 
-1. Install [Fabric API](https://modrinth.com/mod/fabric-api), [ModMenu](https://modrinth.com/mod/modmenu), and [TranslucencyFix](https://modrinth.com/mod/translucencyfix/) (for 1.21-1.21.1.).
+1. Install [Fabric API](https://modrinth.com/mod/fabric-api), [ModMenu](https://modrinth.com/mod/modmenu)
 2. Download and place the Armor Hud mod into your `mods` folder.
 3. Start Minecraft and open the configuration screen via ModMenu or by pressing F10 to adjust the HUD to your liking.
 
@@ -84,7 +83,7 @@ Armor Hud verschafft dir einen Vorteil, da du den Zustand deiner Rüstung immer 
 
 ### Anwendung
 
-1. Installiere [Fabric API](https://modrinth.com/mod/fabric-api), [ModMenu](https://modrinth.com/mod/modmenu) und [TranslucencyFix](https://modrinth.com/mod/translucencyfix/) (für 1.21-1.21.1).
+1. Installiere [Fabric API](https://modrinth.com/mod/fabric-api), [ModMenu](https://modrinth.com/mod/modmenu)
 2. Lade Armor Hud herunter und lege die Datei in deinen `mods`-Ordner.
 
 3. Starte Minecraft und öffne das Konfigurationsmenü über ModMenu oder per F10, um das HUD nach deinen Vorstellungen einzustellen.
